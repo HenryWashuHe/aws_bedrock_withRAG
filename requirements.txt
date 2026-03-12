@@ -1,0 +1,11 @@
+boto3
+awscli
+pypdf
+langchain
+streamlit
+faiss-cpu
+langchain-community
+langchain_aws
+langchain_text_splitters
+langchain_core
+langchain_classic
